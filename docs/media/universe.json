@@ -1,0 +1,42 @@
+{
+ "count": 30000,
+ "total": 5343171,
+ "groups": [
+  {
+   "label": "view-entity",
+   "share": 0.4031
+  },
+  {
+   "label": "upload-entity",
+   "share": 0.2332
+  },
+  {
+   "label": "download-entity",
+   "share": 0.09733333333333333
+  },
+  {
+   "label": "copy-file",
+   "share": 0.0476
+  },
+  {
+   "label": "issue-view",
+   "share": 0.035133333333333336
+  },
+  {
+   "label": "create-transmittal",
+   "share": 0.03136666666666667
+  },
+  {
+   "label": "delete-entity",
+   "share": 0.028433333333333335
+  },
+  {
+   "label": "create-entity",
+   "share": 0.022566666666666665
+  },
+  {
+   "label": "Other actions",
+   "share": 0.10126666666666667
+  }
+ ]
+}
