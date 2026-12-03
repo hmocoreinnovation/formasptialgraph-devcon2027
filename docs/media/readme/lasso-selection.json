@@ -1,0 +1,17 @@
+{
+  "source": "Read from the published lasso screenshot (docs/media/lasso-breakdown.jpg): the selection panel of the activity map.",
+  "selected": 521702,
+  "drawn": 2671586,
+  "accessLevel": [
+    { "label": "Project admin", "count": 242754 },
+    { "label": "Member", "count": 225495 },
+    { "label": "No membership record", "count": 38594, "unknown": true },
+    { "label": "No module access", "count": 14859 }
+  ],
+  "module": [
+    { "label": "Data Management", "count": 508099 },
+    { "label": "Build", "count": 9313 },
+    { "label": "Admin Actions", "count": 4289 },
+    { "label": "Datum", "count": 1 }
+  ]
+}
