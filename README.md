@@ -3,7 +3,7 @@
 
 <a href="https://formaspatialgraph-devcon2027.pages.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/banner.jpg"><img src="docs/media/banner.webp" alt="Spot Red Flags in Autodesk Forma with 2D and 3D Activity Embeddings" width="100%"></picture></a>
 
-**Your folder standard says who can grant access. How do you find the exceptions across an enterprise when every project keeps its own activity log?**
+**Your Forma template dictates who can grant access to files through folder permissions. But how do you measure the exceptions across an enterprise when every project keeps its own activity log, separate from the others?**
 
 <a href="https://formaspatialgraph-devcon2027.pages.dev"><img src="docs/media/readme/btn-site.png" alt="Open the landing page" height="44"></a>&nbsp;&nbsp;<a href="https://formaspatialgraph-devcon2027.pages.dev/#film"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/readme/btn-film-dark.png"><img src="docs/media/readme/btn-film-light.png" alt="Watch the class film" height="44"></picture></a>
 
@@ -56,7 +56,7 @@ At Hermosillo, we mapped 5.34 million recorded Autodesk Forma actions across our
 | # | Learning objective | Evidence |
 | :-: | --- | --- |
 | 1 | Read a 2D or 3D activity embedding and use same-author links to trace related actions across a selection. | <img src="docs/media/readme/pill-code.png" alt="Proven in code" height="20"><br>[`dcIngest.ts`](lib/acc/dcIngest.ts) · [`accdsActivity.ts`](lib/acc/accdsActivity.ts) · [`compute_activity_embeddings.py`](scripts/compute_activity_embeddings.py) · [`activityUniversePayload.ts`](lib/server/activityUniversePayload.ts) · [`activityGraphData.ts`](app/(dashboard)/users/access-analysis/activity/activityGraphData.ts) · [`ActivityUniverse2D.tsx`](app/(dashboard)/users/access-analysis/activity/ActivityUniverse2D.tsx) · [`ActivityUniverse3D.tsx`](app/(dashboard)/users/access-analysis/activity/ActivityUniverse3D.tsx) |
-| 2 | Lasso a cluster and compare its action, role and project breakdowns to isolate a pattern worth auditing. | <img src="docs/media/readme/pill-code.png" alt="Proven in code" height="20"><br>[`activitySelectionBreakdown.ts`](app/(dashboard)/users/access-analysis/activity/activitySelectionBreakdown.ts) · [`activitySelectionBreakdown.test.ts`](app/(dashboard)/users/access-analysis/activity/activitySelectionBreakdown.test.ts) · [`activity-universe.ts`](server/routers/activity-universe.ts) |
+| 2 | Use Forma activity logs to compare projects, then isolate the roles and actions behind a cluster you select. | <img src="docs/media/readme/pill-code.png" alt="Proven in code" height="20"><br>[`activitySelectionBreakdown.ts`](app/(dashboard)/users/access-analysis/activity/activitySelectionBreakdown.ts) · [`activitySelectionBreakdown.test.ts`](app/(dashboard)/users/access-analysis/activity/activitySelectionBreakdown.test.ts) · [`activity-universe.ts`](server/routers/activity-universe.ts) |
 | 3 | Check a flagged event against a project standard and document the evidence for a finding or an allowed exception. | <img src="docs/media/readme/pill-film.png" alt="Shown in the class film" height="20"><br>In the film, not in code |
 
 Key code, from the files above:
